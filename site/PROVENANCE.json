@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T14:35:35+00:00",
+  "generated": "2026-12-11T23:07:02+00:00",
   "snapshot": "2026-08-10",
   "petrodb": {
     "driver": "local_parquet",
@@ -154,31 +154,31 @@
         "purpose": "Per-fracture-job completion data \u2014 trajectory, stages, proppant, fluid"
       }
     },
-    "served_from": "committed snapshot \u2014 portal unreachable on 2026-12-04 (portal API unreachable: <urlopen error timed out>)"
+    "served_from": "committed snapshot \u2014 portal unreachable on 2026-12-11 (portal API unreachable: <urlopen error timed out>)"
   },
   "outputs": {
     "summary.json": {
       "bytes": 245991,
-      "sha256": "112595283f0f844be6a19be6ef9efa153f53f245308344896f34ede55ad692d0"
+      "sha256": "4f6c0684bd67fa697ce75944a565ae545c03ed7d97ebd3855e328453746a03fc"
     },
     "agg_monthly.parquet": {
-      "bytes": 5808968,
+      "bytes": 5807052,
       "rows": 396439,
-      "sha256": "d23d3ac1dcda11e678a0bc2490e1d2212bdc1643e4c2e3d61fe6ff40cc88782e"
+      "sha256": "b9987c268a0c57bbabd731629bdf2729b2e7435a0a435ac0c73fec5512de6df0"
     },
     "wells_slim.parquet": {
-      "bytes": 4083009,
-      "sha256": "4ac7e3751a625079f3fcf07b861896ca6fdfdf9b870f2cd4d29c2aafe8648573"
+      "bytes": 4087176,
+      "sha256": "247e70a9a16cadceed43696eefdd140df419c4d7943c4af7d3b30d0070bc0253"
     },
     "agg_block.parquet": {
-      "bytes": 4362700,
+      "bytes": 4371202,
       "rows": 346186,
-      "sha256": "d02466c4643e3acff215639eb9bbcc1859374a8888124c6aab33079b9ec728b1"
+      "sha256": "07f597243bc04a5aa7253d1586e44474aa9d6d092071be8d359201b2cdd02892"
     },
     "typecurve.parquet": {
-      "bytes": 3925808,
+      "bytes": 3924576,
       "rows": 151287,
-      "sha256": "8dc50f3c9011fd2f78a9eeb9e1b9ebe0b05615500822bb2b8c95d9ac8dd74f4e"
+      "sha256": "4c66c0928e03ff69d812be26941b4f7f0d1315d0cdefdfbc60269d0a1f79c80b"
     },
     "hz_monthly.parquet": {
       "bytes": 1504483,
