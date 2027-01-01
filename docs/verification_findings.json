@@ -18,16 +18,16 @@
   "reconciliation": {
     "oil:AUSTRAL": {
       "months": 240,
-      "petrodb": 25224937.06790072,
+      "petrodb": 25224937.067900717,
       "official": 25224937.163899995,
-      "total_diff_pct": -3.80572898077398e-07,
+      "total_diff_pct": -3.8057291284568177e-07,
       "worst_month_pct": 3.245658848011276e-06
     },
     "oil:GOLFO SAN JORGE": {
       "months": 240,
       "petrodb": 278316548.3821254,
-      "official": 278888898.96840006,
-      "total_diff_pct": -0.20522530240242176,
+      "official": 278888898.9684,
+      "total_diff_pct": -0.20522530240240042,
       "worst_month_pct": 35.179407541424816
     },
     "oil:NEUQUINA": {
@@ -35,13 +35,13 @@
       "petrodb": 330259107.61169076,
       "official": 330823823.6344,
       "total_diff_pct": -0.17069992617379617,
-      "worst_month_pct": 11.357538588769017
+      "worst_month_pct": 11.35753858876912
     },
     "oil:NOROESTE": {
       "months": 240,
       "petrodb": 9515935.554646173,
-      "official": 9554567.347700004,
-      "total_diff_pct": -0.40432802080912195,
+      "official": 9554567.347700002,
+      "total_diff_pct": -0.4043280208091025,
       "worst_month_pct": 28.056885479070676
     },
     "oil:CUYANA": {
@@ -53,24 +53,24 @@
     },
     "gas:AUSTRAL": {
       "months": 240,
-      "petrodb": 206366528.5594202,
-      "official": 206366528.599,
-      "total_diff_pct": -1.9179374184713308e-08,
+      "petrodb": 206366528.55942023,
+      "official": 206366528.59899998,
+      "total_diff_pct": -1.917934530181007e-08,
       "worst_month_pct": 1.8582558936886038e-07
     },
     "gas:GOLFO SAN JORGE": {
       "months": 240,
-      "petrodb": 95648262.8406207,
-      "official": 95885071.931,
-      "total_diff_pct": -0.24697180239871783,
+      "petrodb": 95648262.84062067,
+      "official": 95885071.93100001,
+      "total_diff_pct": -0.2469718023987644,
       "worst_month_pct": 53.99544589888856
     },
     "gas:NEUQUINA": {
       "months": 240,
-      "petrodb": 569338296.0048101,
+      "petrodb": 569338296.0048099,
       "official": 569582992.8288,
-      "total_diff_pct": -0.0429606970486594,
-      "worst_month_pct": 3.4906337368929017
+      "total_diff_pct": -0.04296069704870126,
+      "worst_month_pct": 3.490633736892864
     },
     "gas:NOROESTE": {
       "months": 240,
